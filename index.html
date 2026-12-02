@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheikh Fall | Data scientist and machine learning engineer</title>
+<meta name="description" content="Cheikh Fall, full stack data scientist and machine learning engineer in Dakar: production ML for health insurance claims, data engineering, and research on machine translation for Serer.">
+<link rel="canonical" href="https://cheikhfall03.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheikh Fall | Data scientist and machine learning engineer">
+<meta property="og:description" content="Production ML for health insurance claims, data engineering, and research on machine translation for Serer.">
+<meta property="og:url" content="https://cheikhfall03.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&amp;display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#FFFFFF}
+a{color:#1F5FBF;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#1F2328}
+a:focus-visible{outline:2px solid #1F5FBF;outline-offset:3px;border-radius:2px}
+nav a{color:#1F2328;text-decoration:none}nav a:hover{text-decoration:underline}
+@keyframes lit{from{opacity:.18}to{opacity:1}}
+.pipe .stage{animation:lit .5s ease-out both}
+@media (prefers-reduced-motion:reduce){.pipe .stage{animation:none}}
+@media (max-width:900px){.pipe{grid-template-columns:minmax(0,1fr) !important;row-gap:64px !important}.pipe .card{min-height:0 !important}.pipe .arrow{top:auto !important;right:auto !important;bottom:-46px;left:24px;transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+<div style="background:#FFFFFF;color:#1F2328;font-family:'Archivo',system-ui,sans-serif">
+
+<div style="max-width:1280px;margin:0 auto;padding:36px clamp(20px,5vw,64px) 0;box-sizing:border-box">
+<header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px">
+<a href="#top" style="color:#1F2328;text-decoration:none;font-size:19px;font-weight:700;font-stretch:82%">Cheikh Fall</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:12px 32px;font-size:16px">
+<a href="#claims">Work</a>
+<a href="#research">Research</a>
+<a href="#skills">Skills</a>
+<a href="Cheikh_Fall_CV.pdf">CV (PDF)</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="top" style="padding-top:clamp(64px,9vw,112px)">
+<h1 style="margin:0;max-width:16.5em;font-size:clamp(38px,5.6vw,72px);line-height:1.03;font-weight:650;font-stretch:82%;letter-spacing:-0.022em">Machine learning for health claims, from a photo of a prescription to the reimbursement decision.</h1>
+<p style="margin:32px 0 0;max-width:36em;font-size:clamp(18px,1.8vw,21px);line-height:1.5;color:#59636E">I'm Cheikh Fall, full stack data scientist and machine learning engineer at Alan in Dakar, from data pipelines to production models and analyses. I also research machine translation for Serer, a low-resource Senegalese language.</p>
+<p style="margin:28px 0 0;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:17px"><a href="Cheikh_Fall_CV.pdf">Download CV</a><a href="mailto:cheikh.fall.0398@gmail.com">Email</a><a href="https://www.linkedin.com/in/cheikhfall0398">LinkedIn</a><a href="https://github.com/Cheikhfall03">GitHub</a><a href="https://huggingface.co/Fallovski">Hugging Face</a></p>
+</section>
+</div>
+
+<section id="claims" style="margin-top:clamp(64px,8vw,96px);background:#F3F5F7;padding:clamp(48px,6vw,72px) 0">
+<div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px);box-sizing:border-box">
+<h2 style="margin:0;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">The life of a claim at Alan</h2>
+<p style="margin:12px 0 0;max-width:40em;font-size:17px;line-height:1.5;color:#59636E">From a photo to a decision. I built the three systems in the middle.</p>
+
+<ol class="pipe" style="list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:44px">
+
+<li class="stage" style="position:relative;animation-delay:.05s">
+<div class="card" style="min-height:168px;box-sizing:border-box;padding:20px;border:1.5px dashed #8C959F;border-radius:6px">
+<h3 style="margin:0;font-size:19px;line-height:1.2;font-weight:600;font-stretch:82%">Supporting documents</h3>
+<p style="margin:10px 0 0;font-size:15px;line-height:1.45;color:#59636E">Photos of prescriptions and identity documents.</p>
+</div>
+<p style="margin:16px 0 0;font-size:15px;line-height:1.5;color:#59636E">Often low quality and partly handwritten.</p>
+<div class="arrow" aria-hidden="true" style="position:absolute;top:76px;right:-38px"><svg width="32" height="16" viewBox="0 0 32 16"><path d="M0 8h29M23 2l6 6-6 6" fill="none" stroke="#1F2328" stroke-width="1.5"></path></svg></div>
+</li>
+
+<li class="stage" style="position:relative;animation-delay:.25s">
+<div class="card" style="min-height:168px;box-sizing:border-box;padding:20px;border:1.5px solid #1F2328;border-radius:6px;background:#FFFFFF">
+<h3 style="margin:0;font-size:19px;line-height:1.2;font-weight:600;font-stretch:82%">Field extraction</h3>
+<p style="margin:10px 0 0;font-size:15px;line-height:1.45;color:#59636E">Vision-language models read each document.</p>
+</div>
+<p style="margin:16px 0 0;font-size:15px;line-height:1.5">Fields come out of prescriptions and identity documents, including blurred and handwritten photos, so the claim can move on without manual entry.</p>
+<div class="arrow" aria-hidden="true" style="position:absolute;top:76px;right:-38px"><svg width="32" height="16" viewBox="0 0 32 16"><path d="M0 8h29M23 2l6 6-6 6" fill="none" stroke="#1F2328" stroke-width="1.5"></path></svg></div>
+</li>
+
+<li class="stage" style="position:relative;animation-delay:.45s">
+<div class="card" style="min-height:168px;box-sizing:border-box;padding:20px;border:1.5px solid #1F2328;border-radius:6px;background:#FFFFFF">
+<h3 style="margin:0;font-size:19px;line-height:1.2;font-weight:600;font-stretch:82%">Product matching</h3>
+<p style="margin:10px 0 0;font-size:15px;line-height:1.45;color:#59636E">Each medicine is linked to the catalog.</p>
+</div>
+<p style="margin:16px 0 0;font-size:15px;line-height:1.5">A bi-encoder fine-tuned from doctobert-fr-base retrieves candidates with FAISS and a cross-encoder reranks them. Hard negatives and threshold tuning separate products that differ only in dosage or volume.</p>
+<div class="arrow" aria-hidden="true" style="position:absolute;top:76px;right:-38px"><svg width="32" height="16" viewBox="0 0 32 16"><path d="M0 8h29M23 2l6 6-6 6" fill="none" stroke="#1F2328" stroke-width="1.5"></path></svg></div>
+</li>
+
+<li class="stage" style="position:relative;animation-delay:.65s">
+<div class="card" style="min-height:168px;box-sizing:border-box;padding:20px;border:1.5px solid #1F2328;border-radius:6px;background:#FFFFFF">
+<h3 style="margin:0;font-size:19px;line-height:1.2;font-weight:600;font-stretch:82%">Fraud screening</h3>
+<p style="margin:10px 0 0;font-size:15px;line-height:1.45;color:#59636E">Unusual claims are flagged.</p>
+</div>
+<p style="margin:16px 0 0;font-size:15px;line-height:1.5">Unsupervised anomaly detection and statistical rules, weighted for the different costs of a missed fraud and a wrongly blocked claim.</p>
+<div class="arrow" aria-hidden="true" style="position:absolute;top:76px;right:-38px"><svg width="32" height="16" viewBox="0 0 32 16"><path d="M0 8h29M23 2l6 6-6 6" fill="none" stroke="#1F2328" stroke-width="1.5"></path></svg></div>
+</li>
+
+<li class="stage" style="position:relative;animation-delay:.85s">
+<div class="card" style="min-height:168px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:10px">
+<p style="margin:0;padding:14px 16px;border-radius:4px;background:#E7EEF9;color:#17478F;font-size:17px;font-weight:600;font-stretch:82%">Reimburse</p>
+<p style="margin:0;padding:14px 16px;border-radius:4px;background:#FBEEDC;color:#8A3F06;font-size:17px;font-weight:600;font-stretch:82%">Send for review</p>
+</div>
+<p style="margin:16px 0 0;font-size:15px;line-height:1.5;color:#59636E">Clear claims are paid; flagged ones go to a reviewer.</p>
+</li>
+
+</ol>
+<p style="margin:40px 0 0;font-size:15px;line-height:1.5;color:#59636E">Solid boxes are systems I built; the dashed box is what comes in.</p>
+</div>
+</section>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px) 112px;box-sizing:border-box">
+
+<section id="work" style="margin-top:clamp(88px,10vw,128px)">
+<h2 style="margin:0 0 40px;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">More work</h2>
+<div style="display:flex;flex-direction:column;gap:48px">
+
+<article style="display:flex;flex-wrap:wrap;gap:10px 48px">
+<p style="flex:0 0 240px;margin:0;font-size:15px;line-height:1.5"><span style="font-weight:600">Data engineering</span><br><span style="color:#59636E">Alan</span></p>
+<div style="flex:1 1 520px;max-width:42rem">
+<h3 style="margin:0;font-size:21px;line-height:1.3;font-weight:600;font-stretch:82%">Unit cost history for Alan Shop</h3>
+<p style="margin:8px 0 0;font-size:17px;line-height:1.55">I historized the unit cost at order time in Snowflake: a backfill of past unit cost prices through manually triggered Airflow syncs, refactored dbt views and updated Metabase dashboards. I also mapped Alan's healthcare providers in Senegal and Côte d'Ivoire, geocoding the missing coordinates.</p>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;font-weight:600">Margins on glasses, lenses and wellbeing products now use the cost at the time of each order.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:10px 48px">
+<p style="flex:0 0 240px;margin:0;font-size:15px;line-height:1.5"><span style="font-weight:600">Analytics and storytelling</span><br><span style="color:#59636E">Alan</span></p>
+<div style="flex:1 1 520px;max-width:42rem">
+<h3 style="margin:0;font-size:21px;line-height:1.3;font-weight:600;font-stretch:82%">Amplitude event audit</h3>
+<p style="margin:8px 0 0;font-size:17px;line-height:1.55">To keep Amplitude within its plan's event volume, I measured which events drove usage, presented the numbers to each event's owner as a short, clear story and removed the non-essential events with their agreement.</p>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;font-weight:600">Analytics costs dropped significantly.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:10px 48px">
+<p style="flex:0 0 240px;margin:0;font-size:15px;line-height:1.5"><span style="font-weight:600">NLP research</span><br><span style="color:#59636E">AIMS Senegal, 2026</span></p>
+<div style="flex:1 1 520px;max-width:42rem">
+<h3 style="margin:0;font-size:21px;line-height:1.3;font-weight:600;font-stretch:82%">French to Serer translation</h3>
+<p style="margin:8px 0 0;font-size:17px;line-height:1.55">Seven translation setups compared on 28,892 sentence pairs, checked with a Wolof proximity probe, expert review and paired bootstrap tests. <a href="#research">Paper</a>, <a href="https://github.com/Cheikhfall03/Research_Fr_Srr_NMT">code</a>, <a href="https://huggingface.co/Fallovski/french-serer-nllb-full-ft">model</a></p>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;font-weight:600;font-variant-numeric:tabular-nums">Best model: 21.11 BLEU and 41.36 chrF on the test set.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:10px 48px">
+<p style="flex:0 0 240px;margin:0;font-size:15px;line-height:1.5"><span style="font-weight:600">Reinforcement learning</span><br><span style="color:#59636E">Senelec, 2025</span></p>
+<div style="flex:1 1 520px;max-width:42rem">
+<h3 style="margin:0;font-size:21px;line-height:1.3;font-weight:600;font-stretch:82%">Bidding agents for West Africa's power market</h3>
+<p style="margin:8px 0 0;font-size:17px;line-height:1.55">Multi-agent reinforcement learning (MATD3) on the WAPP day-ahead market, alongside an evolutionary game model of producers and buyers.</p>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;font-weight:600">The learned bidding strategies beat naive baselines on calibrated market data.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:10px 48px">
+<p style="flex:0 0 240px;margin:0;font-size:15px;line-height:1.5"><span style="font-weight:600">Generative AI</span><br><span style="color:#59636E">Personal project</span></p>
+<div style="flex:1 1 520px;max-width:42rem">
+<h3 style="margin:0;font-size:21px;line-height:1.3;font-weight:600;font-stretch:82%">Agentic RAG assistants</h3>
+<p style="margin:8px 0 0;font-size:17px;line-height:1.55">NewsAI and AgenticRAGChat: adaptive RAG and ReAct agents built with LangGraph, using Groq-hosted LLMs, ChromaDB, FAISS and web search. <a href="https://github.com/Cheikhfall03">Code</a></p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section id="research" style="margin-top:clamp(88px,10vw,128px);display:flex;flex-wrap:wrap;gap:16px 48px">
+<h2 style="flex:0 0 240px;margin:0;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">Research</h2>
+<div style="flex:1 1 520px;max-width:42rem;display:flex;flex-direction:column;gap:24px">
+<p style="margin:0;font-size:17px;line-height:1.55"><span style="font-size:19px">Neural Machine Translation from French to the Low-Resource Serer Language</span><br><span style="font-size:15px;color:#59636E">C. Fall, C. M. B. Dione, J. R. Nteupe, A. Ndione. Accepted at CNRIA 2026, IEEE Xplore proceedings.</span></p>
+<p style="margin:0;font-size:17px;line-height:1.55"><span style="font-size:19px">Numerical interval observer for a discrete-time fishery model</span><br><span style="font-size:15px;color:#59636E">MSc thesis, Université Assane Seck de Ziguinchor, 2024.</span></p>
+</div>
+</section>
+
+<section id="skills" style="margin-top:clamp(88px,10vw,128px)">
+<h2 style="margin:0 0 28px;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">Skills</h2>
+<dl style="margin:0;display:flex;flex-wrap:wrap;gap:28px 48px">
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Programming</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">Python, R, SQL</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Machine learning</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">PyTorch, TensorFlow, scikit-learn, XGBoost, Transformers, LoRA</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Retrieval and generative AI</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">Sentence Transformers, FAISS, LangChain, LangGraph, OpenAI SDK, CrewAI, vision-language models</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Data engineering and BI</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">Snowflake, dbt, Airflow, Metabase, Amplitude, geospatial analysis, record linkage</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Maths and methods</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">Reinforcement learning, dynamical systems, interval analysis, optimization, bootstrap significance testing</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">MLOps and deployment</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">MLflow, LangSmith, Docker, Git, GitHub Actions, Flask, Streamlit</dd></div>
+<div style="flex:1 1 300px"><dt style="font-size:16px;font-weight:600">Spoken languages</dt><dd style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#59636E">Wolof (native), French (fluent), English (professional, B2)</dd></div>
+</dl>
+</section>
+
+<section id="education" style="margin-top:clamp(88px,10vw,128px);display:flex;flex-wrap:wrap;gap:56px 48px">
+<div style="flex:1 1 300px">
+<h2 style="margin:0 0 24px;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">Education</h2>
+<div style="display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:17px;line-height:1.45">MSc in Data Science<br><span style="font-size:15px;color:#59636E">AIMS Senegal, Mbour. 2024–2026</span></p>
+<p style="margin:0;font-size:17px;line-height:1.45">MSc in Mathematics and Applications<br><span style="font-size:15px;color:#59636E">Université Assane Seck de Ziguinchor. 2021–2024</span></p>
+<p style="margin:0;font-size:17px;line-height:1.45">BSc in Mathematics<br><span style="font-size:15px;color:#59636E">Université Assane Seck de Ziguinchor. 2018–2021</span></p>
+</div>
+</div>
+<div id="certifications" style="flex:2 1 560px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px;margin:0 0 24px">
+<h2 style="margin:0;font-size:34px;line-height:1.12;font-weight:650;font-stretch:82%;letter-spacing:-0.01em">Certifications</h2>
+<a href="https://www.linkedin.com/in/cheikhfall0398/details/certifications/" style="font-size:15px">Credentials on LinkedIn</a>
+</div>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:18px 40px">
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">NVIDIA-Certified Associate: Generative AI LLMs<br><span style="font-size:15px;color:#59636E">NVIDIA, 2026, valid until 2028</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">AI Engineer for Data Scientists Associate<br><span style="font-size:15px;color:#59636E">DataCamp, 2025, valid until 2027</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">IBM AI Engineering Professional Certificate<br><span style="font-size:15px;color:#59636E">IBM, 2026</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">Applied Data Science Lab<br><span style="font-size:15px;color:#59636E">WorldQuant University, 2026</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">Data Science Certification<br><span style="font-size:15px;color:#59636E">AI Hub Senegal, 2026</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">Fundamentals of Deep Learning<br><span style="font-size:15px;color:#59636E">NVIDIA, 2025</span></li>
+<li style="flex:1 1 260px;font-size:17px;line-height:1.45">AWS Educate Machine Learning Foundations<br><span style="font-size:15px;color:#59636E">Amazon Web Services, 2025</span></li>
+</ul>
+</div>
+</section>
+
+<footer id="contact" style="margin-top:clamp(88px,10vw,128px);padding-top:40px;border-top:1.5px solid #1F2328;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px">
+<div>
+<p style="margin:0;font-size:clamp(24px,3vw,36px);font-weight:600;font-stretch:82%"><a href="mailto:cheikh.fall.0398@gmail.com">cheikh.fall.0398@gmail.com</a></p>
+<p style="margin:8px 0 0;font-size:16px;line-height:1.5;color:#59636E">Academic: <a href="mailto:cheikh.fall@aims-senegal.org">cheikh.fall@aims-senegal.org</a></p>
+</div>
+<p style="margin:0;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:17px"><a href="https://www.linkedin.com/in/cheikhfall0398">LinkedIn</a><a href="https://github.com/Cheikhfall03">GitHub</a><a href="https://huggingface.co/Fallovski">Hugging Face</a><a href="Cheikh_Fall_CV.pdf">CV (PDF)</a></p>
+</footer>
+
+</div>
+</div>
+</body>
+</html>

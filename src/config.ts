@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Cheikh Fall",
   title: "Full Stack Data Scientist & Machine Learning Engineer",
   description:
-    "Cheikh Fall, full stack data scientist and machine learning engineer in Dakar: production ML for health insurance claims, data engineering, and research on machine translation for Serer.",
+    "Cheikh Fall, full stack data scientist and machine learning engineer in Dakar: production machine learning, data engineering and analytics, and research on machine translation for low-resource African languages.",
   accentColor: "#1d4ed8",
   cv: "/Cheikh_Fall_CV.pdf",
   social: {
@@ -12,7 +12,7 @@ export const siteConfig = {
     huggingface: "https://huggingface.co/Fallovski",
   },
   aboutMe:
-    "I'm a full stack data scientist and machine learning engineer at Alan in Dakar. I work across the data stack, from ingestion pipelines in Airflow and dbt to production models for health insurance claims and the analyses teams use to decide. I come from applied mathematics, with an MSc in Data Science from AIMS Senegal, and I research machine translation for Serer, a low-resource Senegalese language: my first-author paper was accepted at CNRIA 2026 (IEEE Xplore proceedings). I speak Wolof, French and English.",
+    "I'm a full stack data scientist and machine learning engineer at Alan in Dakar. I work across the data stack, from ingestion pipelines in Airflow and dbt to machine learning models in production and the analyses teams use to make decisions. I come from applied mathematics, with an MSc in Data Science from AIMS Senegal, and I research machine translation for Serer, a low-resource Senegalese language: my first-author paper was accepted at CNRIA 2026 (IEEE Xplore proceedings). I speak Wolof, French and English.",
   skills: [
     "Python",
     "SQL",
